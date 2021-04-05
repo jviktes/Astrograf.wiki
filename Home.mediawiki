@@ -1,1 +1,9 @@
 Welcome to the Astrograf wiki!
+
+
+Krokové motory - https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tutorial/
+
+čekání na : https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20210402000849&origin=y&SearchText=A4988
+
+https://www.banggood.com/TWO-TREES-CNC-Shield-+-UNO-R3-Board-+4x-A4988-Stepper-Motor-Driver-+4x-4401-Stepper-Motor-Kit-for-3D-Printer-p-1510212.html?utm_source=
+&utm_medium=cpc_organic&gmcCountry=CZ&utm_content=minha&utm_campaign=minha-cz-en-pc&currency=CZK&cur_warehouse=ES&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgs&utm_content=sxxx&utm_campaign=ssc-cz-en-all-0926&ad_id=468344621658&gclid=CjwKCAjwgZuDBhBTEiwAXNofRDgzsiQsUlwaAzASyva7fubi_GmgNAT_cskGYY70Oy2tz_iwixlStxoCm_oQAvD_BwE
