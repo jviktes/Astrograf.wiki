@@ -1,0 +1,1 @@
+ - jednoduchá konzolovka v C#, která simuluje dalekohled. Posílá odpovědi na dotazy ze Stellaria. Odpovědi na aktuální polohu dalekohledu a nějaký fake hodnoty na Sync a Slew příkazy ze Stellaria.
