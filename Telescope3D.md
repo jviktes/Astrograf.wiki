@@ -3,6 +3,8 @@
 # Jednoduchá montáž s 28BYJ-48 motorkem, inspirativní
 https://www.instructables.com/Equatorial-Mount-for-DSLR/
 
+# Zajimavý jednoduchý návrh (2-osy 28BYJ-48)
+https://www.instructables.com/Star-Track-Arduino-Powered-Star-Pointer-and-Tracke/
 
 # Kompletní montáž (hodně profi)
 https://www.instructables.com/3D-Printed-8-GOTO-Telescope/
