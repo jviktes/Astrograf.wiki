@@ -6,6 +6,9 @@ https://www.instructables.com/Equatorial-Mount-for-DSLR/
 # Zajimavý jednoduchý návrh (2-osy 28BYJ-48)
 https://www.instructables.com/Star-Track-Arduino-Powered-Star-Pointer-and-Tracke/
 
+# Pantový astrograf
+https://atlantisq.wordpress.com/2021/01/25/obj-2601-barn-door-tracker-astra-v2/
+
 # Kompletní montáž (hodně profi)
 https://www.instructables.com/3D-Printed-8-GOTO-Telescope/
 
