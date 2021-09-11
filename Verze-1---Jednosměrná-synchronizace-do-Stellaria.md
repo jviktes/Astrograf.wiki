@@ -1,0 +1,2 @@
+ - potencimetry
+ - překvapivě malá odchylka
