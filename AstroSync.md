@@ -3,4 +3,6 @@
  - nutné je mít naistalovaný program pro tvorbu virtuálních COM portů - např. Virtual Serial Ports Emulator 1.0.5.443
 
 
-Přepočet souřadnic: http://www2.arnes.si/~gljsentvid10/sfera/chapter7.htm
+Přepočet souřadnic: 
+http://www.stargazing.net/mas/al_az.htm (online. odtud se dá použít javaskript a chodí to OK)
+http://www2.arnes.si/~gljsentvid10/sfera/chapter7.htm
