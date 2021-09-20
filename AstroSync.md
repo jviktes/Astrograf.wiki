@@ -4,5 +4,8 @@
 
 
 Přepočet souřadnic: 
-http://www.stargazing.net/mas/al_az.htm (online. odtud se dá použít javaskript a chodí to OK)
+http://www.stargazing.net/mas/al_az.htm (online. odtud se dá použít javaskript a chodí to OK) - zdroj pro c#
 http://www2.arnes.si/~gljsentvid10/sfera/chapter7.htm
+
+Další výpočty
+http://www.stargazing.net/mas/sheets.htm
