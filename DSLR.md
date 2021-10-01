@@ -1,0 +1,3 @@
+ - odnož projektu pro dalekohled
+ - EQ montáž pro zrcadlovky, RA motorizované, DEC ručně
+ - ze zbytků a co nejlevnější
