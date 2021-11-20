@@ -1,5 +1,7 @@
 DeepSkyStacker Live
 
+https://www.lencis.cz/jak-se-ucim-astrofoto-s-pointaci/
+
 Planetary Imaging PreProcessor
 https://sites.google.com/site/astropipp/
 
