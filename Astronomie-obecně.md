@@ -11,3 +11,7 @@ Galileo Galilei - Johannes Kepler
 Hvězdný posel – Rozprava s Hvězdným poslem
 
 
+https://www.aldebaran.cz/download.php?fbclid=IwAR1tDVswX2UDsn79PTLiyqPFTeeNpTsI45E1dkUOT4BnXnUFfYyDXUeG6n4
+
+https://www.physics.muni.cz/astrohistorie/
+
